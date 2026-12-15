@@ -1,0 +1,126 @@
+@import url(https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap);
+
+:root {
+  /* Overlay layers */
+  --z-overlay: 400;
+
+  --z-spotlight: 1000; /* Tutorial spotlights/guided help */
+
+  /* System layers */
+  --z-critical: 2000; /* Critical system notifications */
+
+  /* spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-12: 3rem;
+  --spacing-16: 4rem;
+  --spacing-20: 5rem;
+}
+
+:root {
+  --z-content-low: 10;
+  --z-content: 20;
+  --z-content-high: 30;
+  --z-nav-low: 100;
+  --z-nav: 200;
+  --z-nav-sticky: 300;
+
+  --background: hsl(260, 18%, 97%);
+  --foreground: hsl(240, 5%, 12%);
+  --surface: hsl(260, 16%, 94%);
+  --surface-foreground: var(--foreground);
+  --sidebar: hsl(260, 16%, 95%);
+  --sidebar-foreground: var(--foreground);
+  --card: hsl(0, 0%, 100%);
+  --card-foreground: var(--foreground);
+  --popup: hsl(0, 0%, 100%);
+  --popup-foreground: var(--foreground);
+  --primary: hsl(276, 52%, 46%);
+  --primary-foreground: hsl(0, 0%, 100%);
+  --secondary: hsl(274, 48%, 92%);
+  --secondary-foreground: hsl(276, 44%, 30%);
+  --accent: hsl(39, 52%, 44%);
+  --accent-foreground: hsl(0, 0%, 100%);
+  --muted: hsl(250, 12%, 91%);
+  --muted-foreground: hsl(240, 4%, 43%);
+  --success: hsl(146, 54%, 36%);
+  --success-foreground: hsl(0, 0%, 100%);
+  --error: hsl(356, 74%, 48%);
+  --error-foreground: hsl(0, 0%, 100%);
+  --warning: hsl(34, 88%, 44%);
+  --warning-foreground: hsl(0, 0%, 100%);
+  --info: hsl(276, 52%, 46%);
+  --info-foreground: hsl(0, 0%, 100%);
+  --info-hover: hsl(276, 54%, 40%);
+  --info-active: hsl(276, 56%, 35%);
+  --border: hsl(250, 12%, 89%);
+
+  --font-family-base: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+  --font-family-display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", "Segoe UI", Roboto, sans-serif;
+  --font-family-heading: var(--font-family-display);
+  --font-family-monospace: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-family-cursive: var(--font-family-display);
+
+  --radius-sm: 0.5rem;
+  --radius: 0.75rem;
+  --radius-md: 1.125rem;
+  --radius-lg: 1.5rem;
+  --radius-full: 9999px;
+
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.03), 0 6px 20px rgba(29, 29, 31, 0.05);
+  --shadow-md: 0 2px 6px rgba(0, 0, 0, 0.04), 0 12px 28px rgba(29, 29, 31, 0.08);
+  --shadow-lg: 0 4px 12px rgba(0, 0, 0, 0.06), 0 24px 48px rgba(29, 29, 31, 0.14);
+  --shadow-focus: 0 0 0 3px hsla(276, 52%, 46%, 0.24);
+
+  --animation-duration-fast: 150ms;
+  --animation-duration-normal: 220ms;
+  --animation-duration-slow: 320ms;
+
+  --chart-color-1: hsl(276, 52%, 46%);
+  --chart-color-2: hsl(272, 60%, 70%);
+  --chart-color-3: hsl(39, 52%, 44%);
+  --chart-color-4: hsl(146, 54%, 36%);
+  --chart-color-5: hsl(330, 52%, 56%);
+}
+
+.dark {
+  --background: hsl(240, 8%, 8%);
+  --foreground: hsl(240, 8%, 94%);
+  --surface: hsl(240, 7%, 13%);
+  --surface-foreground: var(--foreground);
+  --sidebar: hsl(240, 8%, 11%);
+  --sidebar-foreground: var(--foreground);
+  --card: hsl(240, 7%, 14%);
+  --card-foreground: var(--foreground);
+  --popup: hsl(240, 7%, 14%);
+  --popup-foreground: var(--foreground);
+  --primary: hsl(274, 72%, 72%);
+  --primary-foreground: hsl(240, 10%, 10%);
+  --secondary: hsl(274, 24%, 22%);
+  --secondary-foreground: hsl(240, 8%, 92%);
+  --accent: hsl(39, 64%, 58%);
+  --accent-foreground: hsl(240, 10%, 10%);
+  --muted: hsl(240, 6%, 20%);
+  --muted-foreground: hsl(240, 5%, 66%);
+  --success: hsl(146, 56%, 48%);
+  --success-foreground: hsl(0, 0%, 100%);
+  --error: hsl(356, 76%, 58%);
+  --error-foreground: hsl(0, 0%, 100%);
+  --warning: hsl(34, 90%, 54%);
+  --warning-foreground: hsl(240, 10%, 10%);
+  --info: hsl(274, 72%, 72%);
+  --info-foreground: hsl(240, 10%, 10%);
+  --info-hover: hsl(274, 72%, 66%);
+  --info-active: hsl(274, 72%, 60%);
+  --border: hsl(240, 6%, 22%);
+
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.25), 0 6px 20px rgba(0, 0, 0, 0.35);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.32), 0 14px 28px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 4px 14px rgba(0, 0, 0, 0.38), 0 24px 48px rgba(0, 0, 0, 0.55);
+  --shadow-focus: 0 0 0 3px hsla(274, 72%, 72%, 0.28);
+}

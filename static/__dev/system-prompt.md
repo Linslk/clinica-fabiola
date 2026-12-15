@@ -1,0 +1,1 @@
+Painel de gestão interno e loja virtual para clínica de estética (modelo) (agenda, estoque com lote/validade, caixa, clientes, comissão, notas). O painel é um HTML único (criptografado, com login) servido em static/painel.txt; a página inicial apenas o abre.

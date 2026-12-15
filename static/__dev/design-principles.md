@@ -1,0 +1,4 @@
+Clínica Estética Modelo — estilo Apple HIG (clareza, deferência ao conteúdo e profundidade sutil): fundo claro neutro (#F6F5F9) com leve nuance lilás, cartões brancos puros (#FFFFFF) com bordas hairline sutis e sombra difusa discreta, tinta principal #1D1D1F, rótulos secundários #6B6B72 e único acento funcional em roxo-ameixa (#7B38B2) reservado a ações primárias e estados selecionados.
+Modo claro principal, com tokens equivalentes definidos em .dark.
+Família tipográfica única sem serifa (-apple-system, BlinkMacSystemFont, SF Pro Display, SF Pro Text, Inter, sans-serif), sem fontes serifadas; hierarquia construída por escala, peso e tracking negativo nos títulos (-0.03em), corpo confortável (15px–17px) e números tabulares (tabular-nums) para preços em R$.
+Ritmo em grade de 8pt/4pt, alvos de toque confortáveis (40px–44px no mobile), superfícies unificadas com linhas divisórias sutis e fotografia limpa sem selos sobrepostos.

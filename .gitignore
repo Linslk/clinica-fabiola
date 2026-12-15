@@ -1,0 +1,13 @@
+# Dependências e build
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+
+# Segredos locais e dados reais nunca devem ser versionados
+painel/dados.real.json
+painel/senha*.txt
+painel/chave*.txt
+painel/preview-local.html
+*.log

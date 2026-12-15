@@ -1,0 +1,601 @@
+.authWrap {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--spacing-4);
+  background: var(--background);
+}
+
+.authSkeleton {
+  width: min(100%, 400px);
+  height: 440px;
+  border-radius: var(--radius-lg);
+}
+
+.authCard {
+  width: min(100%, 400px);
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: var(--spacing-8) var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.authLogo {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+  align-self: center;
+}
+
+.authBadge {
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: var(--radius-full);
+  background: var(--surface);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.authBadgeIcon {
+  width: 0.8125rem;
+  height: 0.8125rem;
+}
+
+.authTitle {
+  margin: 0;
+  text-align: center;
+  font-family: var(--font-family-display);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.028em;
+}
+
+.authSub {
+  margin: 0;
+  text-align: center;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+  line-height: 1.45;
+}
+
+.demoKeyBox {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px dashed color-mix(in srgb, var(--primary) 40%, var(--border));
+  font-size: 0.8125rem;
+  color: var(--foreground);
+}
+
+.demoKeyTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.demoKeyCode {
+  font-family: var(--font-family-monospace);
+  font-weight: 600;
+  padding: 0.0625rem 0.375rem;
+  border-radius: var(--radius-sm);
+  background: var(--card);
+  border: 1px solid var(--border);
+}
+
+.authFooter {
+  display: flex;
+  justify-content: center;
+  gap: var(--spacing-4);
+  padding-top: var(--spacing-2);
+}
+
+.inlineLink {
+  font-size: 0.8125rem;
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.inlineLink:hover {
+  text-decoration: underline;
+}
+
+.page {
+  min-height: 100vh;
+  background: var(--background);
+  color: var(--foreground);
+}
+
+.header {
+  background: color-mix(in oklab, var(--card) 86%, transparent);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  border-bottom: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+}
+
+.headerInner {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: var(--spacing-4);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-3);
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.headerTitle {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.headerSub {
+  margin: 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.headerActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.btnIcon {
+  width: 0.875rem;
+  height: 0.875rem;
+  margin-right: 0.375rem;
+}
+
+.main {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding: var(--spacing-6) var(--spacing-4) var(--spacing-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-6);
+}
+
+.infoBanner {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-3);
+  padding: var(--spacing-3) var(--spacing-4);
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--muted-foreground);
+}
+
+.infoBanner strong {
+  color: var(--foreground);
+}
+
+.infoBanner p {
+  margin: 0;
+}
+
+.infoIcon {
+  width: 1.0625rem;
+  height: 1.0625rem;
+  color: var(--primary);
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+}
+
+.loadingStack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.loadingRow {
+  height: 5rem;
+}
+
+.loadingCard {
+  height: 10rem;
+}
+
+.errorState,
+.emptyBox {
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-8);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.emptyTitle {
+  margin: 0;
+  font-weight: 600;
+}
+
+.emptySub {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.tabs {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.tabTrigger {
+  gap: 0.375rem;
+}
+
+.tabIcon {
+  width: 0.9375rem;
+  height: 0.9375rem;
+}
+
+.tabContent {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-3);
+}
+
+.kpiCard {
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  border-radius: var(--radius);
+  padding: var(--spacing-4);
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  box-shadow: var(--shadow);
+}
+
+.kpiCard span {
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+}
+
+.kpiCard strong {
+  font-size: 1.625rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  font-variant-numeric: tabular-nums;
+}
+
+.filterBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-3);
+}
+
+.filterLabel {
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.selectWrap {
+  width: 240px;
+}
+
+.ordersList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.orderCard {
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-4);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-3);
+}
+
+.orderHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-2);
+}
+
+.orderIdBlock {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-2);
+}
+
+.orderCode {
+  font-family: var(--font-family-monospace);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--primary);
+}
+
+.orderDate {
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+.orderTotal {
+  font-size: 1.125rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.orderClientRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--spacing-3);
+  font-size: 0.875rem;
+}
+
+.clientMeta {
+  color: var(--muted-foreground);
+}
+
+.clientDetail {
+  margin: 0.25rem 0 0;
+  color: var(--muted-foreground);
+  font-size: 0.8125rem;
+}
+
+.orderItems {
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-3);
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.orderItemRow {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--spacing-2);
+  font-size: 0.8125rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.orderControls {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--spacing-3);
+  padding-top: var(--spacing-2);
+  border-top: 1px solid color-mix(in srgb, var(--foreground) 7%, transparent);
+}
+
+.controlGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.controlLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--muted-foreground);
+}
+
+.warnBox {
+  padding: var(--spacing-3) var(--spacing-4);
+  border-radius: var(--radius);
+  background: color-mix(in oklab, var(--warning) 10%, var(--card));
+  font-size: 0.8125rem;
+  line-height: 1.5;
+}
+
+.searchProdRow {
+  display: flex;
+}
+
+.searchProdWrap {
+  position: relative;
+  width: min(100%, 420px);
+  display: flex;
+  align-items: center;
+}
+
+.searchProdIcon {
+  position: absolute;
+  left: 0.75rem;
+  width: 0.9375rem;
+  height: 0.9375rem;
+  color: var(--muted-foreground);
+  pointer-events: none;
+}
+
+.searchProdInput {
+  padding-left: 2.25rem;
+  background: var(--card);
+}
+
+.productsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.productRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-3);
+  padding: var(--spacing-3);
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  border-radius: var(--radius);
+}
+
+.productThumb {
+  width: 52px;
+  height: 62px;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  flex-shrink: 0;
+}
+
+.productMain {
+  flex: 1;
+  min-width: 180px;
+}
+
+.productTop {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-2);
+  font-size: 0.9375rem;
+}
+
+.productBadges {
+  display: inline-flex;
+  gap: 0.375rem;
+}
+
+.productMeta {
+  margin: 0.25rem 0 0;
+  font-size: 0.8125rem;
+  color: var(--muted-foreground);
+  font-variant-numeric: tabular-nums;
+}
+
+.configCard {
+  max-width: 620px;
+  background: var(--card);
+  border: 1px solid color-mix(in srgb, var(--foreground) 8%, transparent);
+  border-radius: var(--radius-md);
+  padding: var(--spacing-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  box-shadow: var(--shadow);
+}
+
+.configTitle {
+  margin: 0;
+  font-family: var(--font-family-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.configSub {
+  margin: 0;
+  font-size: 0.875rem;
+  color: var(--muted-foreground);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.fullBtn {
+  width: 100%;
+  min-height: 2.75rem;
+  border-radius: var(--radius-full);
+}
+
+.errorBox {
+  margin: 0;
+  padding: 0.625rem 0.75rem;
+  border-radius: var(--radius-sm);
+  background: color-mix(in oklab, var(--error) 10%, var(--card));
+  border: 1px solid color-mix(in oklab, var(--error) 30%, transparent);
+  color: var(--error);
+  font-size: 0.8125rem;
+}
+
+.dialogForm {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+  margin-top: var(--spacing-2);
+}
+
+.switchRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--spacing-4);
+  padding: var(--spacing-3);
+  background: var(--surface);
+  border-radius: var(--radius);
+}
+
+.switchLabel {
+  display: block;
+  font-size: 0.875rem;
+}
+
+.switchSub {
+  margin: 0.125rem 0 0;
+  font-size: 0.75rem;
+  color: var(--muted-foreground);
+}
+
+@media (min-width: 640px) {
+  .kpiGrid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .orderControls {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

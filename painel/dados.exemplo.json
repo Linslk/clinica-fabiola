@@ -1,0 +1,231 @@
+{
+  "demo": true,
+  "entradas": [
+    {
+      "d": "2026-08-10",
+      "n": "Cliente Inativa Exemplo",
+      "v": 320,
+      "f": "Pix",
+      "s": "Limpeza de pele coreana"
+    },
+    {
+      "d": "2026-09-12",
+      "n": "Mariana Alves",
+      "v": 450,
+      "f": "Pix",
+      "s": "Peeling coreano"
+    },
+    {
+      "d": "2026-09-20",
+      "n": "Camila Rocha",
+      "v": 850,
+      "f": "Crédito 2x",
+      "s": "Botox"
+    },
+    {
+      "d": "2026-10-05",
+      "n": "Beatriz Ferreira",
+      "v": 300,
+      "f": "Pix",
+      "s": "Massagem modeladora"
+    },
+    {
+      "d": "2026-10-18",
+      "n": "Juliana Mendes",
+      "v": 500,
+      "f": "Crédito 1x",
+      "s": "Skinbooster"
+    },
+    {
+      "d": "2026-11-08",
+      "n": "Larissa Oliveira",
+      "v": 280,
+      "f": "Débito",
+      "s": "Microagulhamento (PDRN)"
+    },
+    {
+      "d": "2026-11-22",
+      "n": "Helena Castro",
+      "v": 850,
+      "f": "Pix",
+      "s": "Botox VIP"
+    },
+    {
+      "d": "2026-12-03",
+      "n": "Fernanda Ribeiro",
+      "v": 150,
+      "f": "Dinheiro",
+      "s": "Limpeza de pele coreana"
+    },
+    {
+      "d": "2026-12-09",
+      "n": "Patrícia Gomes",
+      "v": 550,
+      "f": "Pix",
+      "s": "Massagem linfática (drenagem)"
+    }
+  ],
+  "led": [
+    {
+      "mes": "2026-10",
+      "dias": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "at": [
+        {
+          "d": "2026-10-17",
+          "h": "09:00",
+          "n": "Mariana Alves",
+          "v": 250,
+          "def": 0,
+          "f": "Pix"
+        },
+        {
+          "d": "2026-10-17",
+          "h": "10:00",
+          "n": "Beatriz Ferreira",
+          "v": 400,
+          "def": 100,
+          "f": "Pix"
+        },
+        {
+          "d": "2026-10-18",
+          "h": "14:00",
+          "n": "Camila Rocha",
+          "v": 320,
+          "def": 0,
+          "f": "Crédito 1x"
+        }
+      ],
+      "desp": [
+        {
+          "desc": "Locação equipamento laser",
+          "v": 450
+        }
+      ]
+    },
+    {
+      "mes": "2026-11",
+      "dias": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "at": [
+        {
+          "d": "2026-11-14",
+          "h": "09:30",
+          "n": "Juliana Mendes",
+          "v": 600,
+          "def": 0,
+          "f": "Pix"
+        },
+        {
+          "d": "2026-11-14",
+          "h": "11:00",
+          "n": "Helena Castro",
+          "v": 250,
+          "def": 0,
+          "f": "Débito"
+        },
+        {
+          "d": "2026-11-15",
+          "h": "15:00",
+          "n": "Patrícia Gomes",
+          "v": 400,
+          "def": 0,
+          "f": "Pix"
+        }
+      ],
+      "desp": [
+        {
+          "desc": "Locação equipamento laser",
+          "v": 450
+        }
+      ]
+    }
+  ],
+  "produtos": [
+    {
+      "nome": "Protetor Solar Facial FPS 60 Toque Seco 50g",
+      "preco": 89.9,
+      "lotes": [
+        {
+          "v": "2027-08-01",
+          "q": 14
+        }
+      ]
+    },
+    {
+      "nome": "Sérum Vitamina C 15% Antioxidante 30ml",
+      "preco": 139,
+      "lotes": [
+        {
+          "v": "2027-06-01",
+          "q": 10
+        }
+      ]
+    },
+    {
+      "nome": "Gel de Limpeza Suave Facial 200ml",
+      "preco": 64.9,
+      "lotes": [
+        {
+          "v": "2027-10-01",
+          "q": 18
+        }
+      ]
+    },
+    {
+      "nome": "Hidratante Reparador Barreira Cutânea 50g",
+      "preco": 112,
+      "lotes": [
+        {
+          "v": "2027-02-01",
+          "q": 6
+        }
+      ]
+    },
+    {
+      "nome": "Espuma Facial Calmante Pós-Procedimento 150ml",
+      "preco": 78,
+      "lotes": [
+        {
+          "v": "2027-09-01",
+          "q": 9
+        }
+      ]
+    },
+    {
+      "nome": "Colágeno Verisol + Ácido Hialurônico Suplemento 30 sachês",
+      "preco": 165,
+      "lotes": [
+        {
+          "v": "2027-11-01",
+          "q": 8
+        }
+      ]
+    },
+    {
+      "nome": "Shampoo Dermocosmético Fortalecedor 250ml",
+      "preco": 94,
+      "lotes": [
+        {
+          "v": "2027-12-01",
+          "q": 7
+        }
+      ]
+    },
+    {
+      "nome": "Sabonete Líquido Glicerinado Neutro 250ml",
+      "preco": 49.9,
+      "lotes": [
+        {
+          "v": "2028-01-01",
+          "q": 12
+        }
+      ]
+    }
+  ],
+  "exc": []
+}
